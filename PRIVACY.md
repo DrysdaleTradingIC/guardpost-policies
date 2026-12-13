@@ -1,6 +1,6 @@
 # GuardPost Privacy Policy
 
-Last updated: 15 December 2026
+Last updated: 14 December 2026
 
 GuardPost is a private moderation and anti-scam bot operated by Drysdale Trading Group ("we") for the Drysdale Trading Group Discord server. It is not offered to other servers. This policy explains what GuardPost processes and stores. It adds to the Drysdale Trading Group privacy policy at https://drysdaletradinggroup.com/privacy-policy.
 

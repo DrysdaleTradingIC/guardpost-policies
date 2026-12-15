@@ -1,6 +1,6 @@
 # GuardPost Privacy Policy
 
-Last updated: 14 December 2026
+Last updated: 15 December 2026
 
 GuardPost is a private moderation and anti-scam bot operated by Drysdale Trading Group ("we") for the Drysdale Trading Group Discord server. It is not offered to other servers. This policy explains what GuardPost processes and stores. It adds to the Drysdale Trading Group privacy policy at https://drysdaletradinggroup.com/privacy-policy.
 
@@ -13,6 +13,7 @@ GuardPost protects members from scams. It detects accounts impersonating staff, 
 ## Information GuardPost processes but does not store
 
 - **Message content.** Each message sent in the server is checked in memory for scam links, scam wording and spam, then discarded. GuardPost does not keep a copy of members' messages and does not read direct messages.
+- **Images.** If moderators switch on the scam image check, images posted in the channels they choose are read in memory (the text in the image is extracted on GuardPost's own server, not by any outside service) and then discarded. Images are not kept.
 - **Profile details.** Usernames, display names, server nicknames, account creation dates, join dates, roles and Discord's own safety flags are read from Discord to check for impersonation and suspicious accounts.
 
 When GuardPost flags a message or account, it posts an alert in a private moderator channel inside Discord. The alert can include the flagged message text and the account's name. If moderators switch on message logging, deleted and edited messages are posted in a private log channel inside Discord. These posts are held by Discord, not by GuardPost.
@@ -26,6 +27,7 @@ GuardPost stores the following on a private server, linked to Discord user IDs:
 - Roles saved when a member is quarantined, so they can be restored.
 - Lists of user IDs that moderators have marked as trusted, and records of which flagged accounts have already been reported.
 - A short numeric fingerprint of current members' profile pictures, used to detect copies of staff pictures. The picture itself is not stored, and the fingerprint is deleted when the member leaves the server.
+- A short numeric fingerprint of images that moderators have marked as scam images, so copies can be recognised. The image itself is not stored.
 - Server settings: channel IDs, role IDs, blocked words and blocked websites.
 
 ## How the information is used
